@@ -524,28 +524,28 @@
     background:#2d2144;
     border:3px solid #0e0918;
     box-shadow:4px 4px 0 #ff6b7a;
-    font-size:10px;
+    font-size:12px;
     font-weight:700;
-    letter-spacing:.7px;
+    letter-spacing:.5px;
     text-transform:uppercase;
   }
   .hud-left{display:flex;align-items:center;gap:10px;min-width:0}
-  .hud-level{padding:5px 7px;background:var(--yellow);color:var(--ink);border:2px solid #0e0918;white-space:nowrap}
-  .hud-name{color:#e9dcff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:280px}
-  .hud-stats{display:flex;align-items:center;gap:10px;color:#cbbcea;white-space:nowrap}
-  .hud-stats b{color:#fff;font-size:12px}
+  .hud-level{padding:5px 8px;background:var(--yellow);color:var(--ink);border:2px solid #0e0918;white-space:nowrap}
+  .hud-name{color:#e9dcff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:300px}
+  .hud-stats{display:flex;align-items:center;gap:12px;color:#d6c8f0;white-space:nowrap}
+  .hud-stats b{color:#fff;font-size:14px}
   .hud-actions{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
   .hud-btn{
     appearance:none;
-    min-height:30px;
-    padding:5px 8px;
+    min-height:34px;
+    padding:6px 10px;
     color:var(--paper);
     background:#44335f;
     border:2px solid #0e0918;
     box-shadow:2px 2px 0 #0e0918;
-    font-size:9px;
+    font-size:11px;
     font-weight:700;
-    letter-spacing:.4px;
+    letter-spacing:.3px;
     text-transform:uppercase;
     cursor:pointer;
   }
@@ -590,33 +590,34 @@
     box-shadow:8px 8px 0 var(--coral);
     text-align:center;
   }
-  .screen-kicker{font-size:9px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--rose);margin-bottom:8px}
-  .screen-card h2{margin:0 0 10px;font-size:clamp(24px,4vw,42px);letter-spacing:-.05em;text-shadow:3px 3px 0 #fff1b8}
-  .screen-card p{margin:0 auto 16px;max-width:430px;font-size:11px;line-height:1.6;color:var(--ink-soft)}
+  .screen-kicker{font-size:11px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--rose);margin-bottom:8px}
+  .screen-card h2{margin:0 0 10px;font-size:clamp(26px,4vw,44px);letter-spacing:-.05em;text-shadow:3px 3px 0 #fff1b8}
+  .screen-card p{margin:0 auto 16px;max-width:460px;font-size:13px;line-height:1.6;color:var(--ink-soft)}
   .controls-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:14px 0 18px;text-align:left}
-  .control-key{padding:7px;background:#f2e6d3;border:2px solid var(--ink);font-size:9px;line-height:1.4}
-  .control-key b{display:block;color:var(--rose);font-size:10px;margin-bottom:2px}
+  .control-key{padding:8px;background:#f2e6d3;border:2px solid var(--ink);font-size:11px;line-height:1.4}
+  .control-key b{display:block;color:var(--rose);font-size:12px;margin-bottom:2px}
   .screen-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:9px}
-  .screen-actions .btn{min-height:42px;font-size:10px;padding:9px 13px}
-  .screen-note{margin-top:12px;font-size:8px;letter-spacing:.6px;text-transform:uppercase;color:#8e7f9f}
+  .screen-actions .btn{min-height:44px;font-size:12px;padding:10px 15px}
+  .screen-note{margin-top:12px;font-size:10px;letter-spacing:.4px;text-transform:uppercase;color:#7c6c8e}
   .win-stats{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:16px 0 18px}
   .win-stat{padding:10px;background:#f2e6d3;border:2px solid var(--ink)}
-  .win-stat span{display:block;font-size:8px;letter-spacing:.8px;text-transform:uppercase;color:var(--ink-soft);margin-bottom:3px}
-  .win-stat b{font-size:18px;color:var(--rose)}
+  .win-stat span{display:block;font-size:10px;letter-spacing:.8px;text-transform:uppercase;color:var(--ink-soft);margin-bottom:3px}
+  .win-stat b{font-size:20px;color:var(--rose)}
   .game-toast{
     position:absolute;
-    left:50%;top:16px;
+    left:50%;top:14px;
     z-index:6;
     transform:translate(-50%,-10px);
-    max-width:90%;
-    padding:8px 12px;
-    background:rgba(20,14,32,.9);
+    max-width:92%;
+    padding:9px 14px;
+    background:rgba(20,14,32,.94);
     color:#fff8ea;
     border:2px solid #0e0918;
     box-shadow:3px 3px 0 #ffd166;
-    font-size:10px;
+    font-size:13px;
     font-weight:700;
-    letter-spacing:.4px;
+    letter-spacing:.3px;
+    line-height:1.35;
     text-align:center;
     opacity:0;
     pointer-events:none;
@@ -625,7 +626,7 @@
   .game-toast.show{opacity:1;transform:translate(-50%,0)}
   .game-tip{
     display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
-    font-size:9px;color:#a897c2;letter-spacing:.5px;text-transform:uppercase;
+    font-size:11px;color:#b9a9d2;letter-spacing:.4px;text-transform:uppercase;
   }
   .game-tip b{color:#ffd166}
   .touch-controls{display:none;grid-template-columns:1fr 1fr;gap:10px;margin-top:2px}
@@ -680,8 +681,8 @@
     .portrait-hint{
       display:block;
       text-align:center;
-      font-size:9px;
-      letter-spacing:.6px;
+      font-size:11px;
+      letter-spacing:.5px;
       text-transform:uppercase;
       color:#a897c2;
     }
@@ -699,8 +700,8 @@
     .letter{padding:24px 20px}
     .letter__stamp{width:44px;height:44px;font-size:16px;top:12px;right:12px}
     .letter h2{max-width:80%}
-    .hud-name{max-width:150px}
-    .hud-stats{gap:7px;font-size:9px}
+    .hud-name{max-width:170px}
+    .hud-stats{gap:8px;font-size:11px}
     .game-topbar{gap:7px}
     .hud-actions{width:100%}
     .hud-btn{flex:1 1 auto}
@@ -890,7 +891,7 @@
   <div class="game-shell">
     <div class="game-topbar">
       <div class="hud-left">
-        <span class="hud-level" id="hudLevel">Уровень 1/10</span>
+        <span class="hud-level" id="hudLevel">Уровень 1/24</span>
         <span class="hud-name" id="hudName">Уютный старт</span>
       </div>
       <div class="hud-stats">
@@ -913,7 +914,7 @@
         <div class="screen-card">
           <div class="screen-kicker">пасхалка найдена · секретный режим</div>
           <h2>Тролль Паркур</h2>
-          <p>Оля, это не обычная прогулка. Пол может врать, двери — исчезать, а шипы — улыбаться. 10 уровней милого коварства. Дойди до конца, если осмелишься.</p>
+          <p>Оля, это не обычная прогулка. Пол может врать, двери — исчезать, а шипы — улыбаться. 24 уровня милого коварства: пружины, ленты, лазеры, ветер и норы. Дойди до конца, если осмелишься.</p>
           <div class="controls-grid">
             <div class="control-key"><b>A / D</b>движение</div>
             <div class="control-key"><b>W / ↑ / Space</b>прыжок</div>
@@ -947,7 +948,7 @@
         <div class="screen-card">
           <div class="screen-kicker">финальный уровень пройден</div>
           <h2>Оля, ты легенда!</h2>
-          <p>Ты прошла все 10 уровней троллинга. Это официально подтверждает: ты справляешься с любыми полами, которые пытаются исчезнуть у тебя из-под ног.</p>
+          <p>Ты прошла все 24 уровня троллинга. Это официально подтверждает: ты справляешься с любыми полами, которые пытаются исчезнуть у тебя из-под ног.</p>
           <div class="win-stats">
             <div class="win-stat"><span>общее время</span><b id="winTime">00:00</b></div>
             <div class="win-stat"><span>всего смертей</span><b id="winDeaths">0</b></div>
@@ -975,7 +976,7 @@
 
     <div class="game-tip">
       <span><b>R</b> рестарт · <b>Esc</b> пауза · <b>M</b> звук · <b>F3 + B</b> хитбоксы</span>
-      <span>10 уровней · без чекпоинтов · только любовь</span>
+      <span>24 уровня · без чекпоинтов · только любовь</span>
     </div>
   </div>
 </div>
@@ -1263,7 +1264,7 @@
   // ============================================================
   const ground = (x, w, extra = {}) => ({ x, y: GROUND_Y, w, h: 40, style: 'grass', ...extra });
   const plat = (x, y, w, h, extra = {}) => ({ x, y, w, h, style: 'stone', ...extra });
-  const makeFinish = (x, y = 196, extra = {}) => ({ x, y, w: 28, h: 36, ...extra });
+  const makeFinish = (x, y = 196, extra = {}) => ({ x, y, w: 38, h: 36, ...extra });
   const spike = (x, y, w, h, extra = {}) => ({ type: 'spike', x, y, w, h, dir: 'up', ...extra });
 
   const levelData = [
@@ -1546,7 +1547,7 @@
     //          узкая дорожка и только потом настоящий финиш.
     // ---------------------------------------------------------
     {
-      name: 'Финальный гаунтлет',
+      name: 'Гаунтлет',
       width: 2600,
       spawn: { x: 28, y: 200 },
       platforms: [
@@ -1599,6 +1600,681 @@
       finishes: [
         makeFinish(1560, 196, { fake: true, triggersFinal: true }),
         makeFinish(2480, 196, { real: true, hiddenUntilFinal: true })
+      ]
+    },
+
+    // ---------------------------------------------------------
+    // УРОВЕНЬ 11. Знакомство с пружинами-грибами.
+    // ---------------------------------------------------------
+    {
+      name: 'Пружинные грибы',
+      width: 1520,
+      spawn: { x: 28, y: 200 },
+      platforms: [
+        ground(0, 180),
+        ground(250, 142),
+        plat(444, 188, 96, 14, { style: 'stone' }),
+        ground(600, 140),
+        ground(770, 80, { fake: true, fakeDelay: 0.2 }),
+        ground(880, 120),
+        plat(1050, 150, 80, 14, { style: 'wood' }),
+        plat(1180, 190, 70, 14, { style: 'stone' }),
+        ground(1290, 210)
+      ],
+      bouncePads: [
+        { x: 140, y: 232, w: 40, h: 10, power: 500 },
+        { x: 352, y: 232, w: 40, h: 10, power: 500 },
+        { x: 960, y: 232, w: 40, h: 10, power: 520 }
+      ],
+      popSpikes: [
+        { x: 302, baseY: 232, w: 22, h: 18, triggerX: 256, triggerW: 70 }
+      ],
+      signs: [
+        { x: 56, y: 196, text: 'гриб подбросит.\nпрыгай с края!' },
+        { x: 466, y: 168, text: 'выше!\nещё выше!' },
+        { x: 1310, y: 196, text: 'финиш совсем\nрядом' }
+      ],
+      finishes: [makeFinish(1400, 196, { real: true })]
+    },
+
+    // ---------------------------------------------------------
+    // УРОВЕНЬ 12. Конвейерные ленты: вперёд, назад и кнопка-переворот.
+    // ---------------------------------------------------------
+    {
+      name: 'Ленты вперёд',
+      width: 1680,
+      spawn: { x: 28, y: 200 },
+      platforms: [
+        ground(0, 160),
+        plat(200, 220, 160, 12, { style: 'conveyor', conveyor: 60 }),
+        plat(424, 220, 150, 12, { style: 'conveyor', conveyor: -70 }),
+        plat(628, 210, 130, 12, { style: 'conveyor', conveyor: -95 }),
+        ground(820, 140),
+        plat(1024, 222, 180, 10, { style: 'conveyor', conveyor: 80 }),
+        ground(1268, 140),
+        ground(1470, 180)
+      ],
+      hazards: [
+        spike(500, 202, 22, 18)
+      ],
+      popSpikes: [
+        { x: 1100, baseY: 222, w: 22, h: 18, triggerX: 1052, triggerW: 80 }
+      ],
+      buttons: [
+        { id: 'b12', x: 1310, y: 222, w: 20, h: 10, effect: 'reverse', duration: 2.2 }
+      ],
+      signs: [
+        { x: 44, y: 196, text: 'лента сама\nнесёт вперёд' },
+        { x: 392, y: 196, text: 'а эта — назад.\nне сдавайся' },
+        { x: 840, y: 196, text: 'главное —\nне стоять' },
+        { x: 1490, y: 196, text: 'кнопка? опять?\nпросто беги' }
+      ],
+      finishes: [makeFinish(1560, 196, { real: true })]
+    },
+
+    // ---------------------------------------------------------
+    // УРОВЕНЬ 13. Лазерные лучи: вертикальные ворота и горизонтальный
+    // луч над шипами. Всё по ритму.
+    // ---------------------------------------------------------
+    {
+      name: 'Лазерный вальс',
+      width: 1680,
+      spawn: { x: 28, y: 200 },
+      platforms: [
+        ground(0, 270),
+        ground(270, 200),
+        ground(530, 220),
+        ground(814, 220),
+        ground(1080, 300),
+        ground(1436, 224)
+      ],
+      hazards: [
+        spike(1156, 214, 22, 18),
+        spike(1262, 214, 22, 18)
+      ],
+      popSpikes: [
+        { x: 386, baseY: 232, w: 24, h: 20, triggerX: 340, triggerW: 70 },
+        { x: 664, baseY: 232, w: 22, h: 18, triggerX: 614, triggerW: 70 }
+      ],
+      ceilingTraps: [
+        { type: 'icicle', x: 423, y: 60, w: 14, h: 28, triggerX: 360, triggerW: 70 }
+      ],
+      lasers: [
+        { x: 300, y: 40, w: 6, h: 192, period: 2.2, onTime: 1.0, offset: 0.2 },
+        { x: 576, y: 40, w: 6, h: 192, period: 1.8, onTime: 0.8, offset: 0.5 },
+        { x: 1100, y: 148, w: 200, h: 6, period: 2.8, onTime: 1.1, offset: 0.4 },
+        { x: 1470, y: 40, w: 6, h: 192, period: 2.0, onTime: 0.9, offset: 1.0 }
+      ],
+      signs: [
+        { x: 104, y: 196, text: 'лазеры любят\nритм' },
+        { x: 872, y: 196, text: 'жди паузу\nи прыгай' },
+        { x: 1344, y: 196, text: 'финиш за\nлучом' }
+      ],
+      finishes: [makeFinish(1560, 196, { real: true })]
+    },
+
+    // ---------------------------------------------------------
+    // УРОВЕНЬ 14. Ветер: попутный, встречный и восходящий поток.
+    // ---------------------------------------------------------
+    {
+      name: 'Ветер перемен',
+      width: 1720,
+      spawn: { x: 28, y: 200 },
+      platforms: [
+        ground(0, 200),
+        ground(350, 170),
+        ground(576, 130),
+        plat(792, 150, 96, 14, { style: 'wood' }),
+        plat(938, 110, 76, 12, { style: 'wood' }),
+        ground(1064, 150),
+        ground(1274, 126),
+        ground(1500, 190)
+      ],
+      windZones: [
+        { x: 160, y: 30, w: 240, h: 240, fx: 120, fy: 0 },
+        { x: 700, y: 10, w: 130, h: 260, fx: 0, fy: -520 },
+        { x: 1080, y: 0, w: 60, h: 270, fx: -85, fy: 0 },
+        { x: 1390, y: 10, w: 160, h: 260, fx: 90, fy: -420 }
+      ],
+      popSpikes: [
+        { x: 640, baseY: 232, w: 22, h: 18, triggerX: 594, triggerW: 60 }
+      ],
+      signs: [
+        { x: 48, y: 196, text: 'ветер дует\nв спину' },
+        { x: 470, y: 196, text: 'в струе прыжок\nвзлетает выше' },
+        { x: 1088, y: 196, text: 'против ветра —\nтерпение' },
+        { x: 1288, y: 196, text: 'последний\nпорыв' }
+      ],
+      finishes: [makeFinish(1600, 196, { real: true })]
+    },
+
+    // ---------------------------------------------------------
+    // УРОВЕНЬ 15. Норы-порталы и первый вкус исчезающих мостиков.
+    // ---------------------------------------------------------
+    {
+      name: 'Двери и поры',
+      width: 1800,
+      spawn: { x: 28, y: 200 },
+      platforms: [
+        ground(0, 240),
+        plat(560, 150, 110, 14, { style: 'wood' }),
+        plat(720, 186, 70, 12, { fakeSafe: true, fakeDelay: 0.18, style: 'stone' }),
+        ground(840, 60),
+        ground(930, 70, { fake: true, fakeDelay: 0.24 }),
+        ground(1030, 120),
+        plat(1440, 120, 110, 14, { style: 'stone' }),
+        plat(1600, 150, 100, 14, { style: 'wood' })
+      ],
+      portals: [
+        { id: 'p15a', x: 190, y: 204, w: 20, h: 28, target: 'p15b', toast: 'Нора! Это работает.' },
+        { id: 'p15b', x: 600, y: 122, w: 20, h: 28 },
+        { id: 'p15c', x: 1090, y: 204, w: 20, h: 28, target: 'p15d', toast: 'Ещё одна нора — и почти финиш.' },
+        { id: 'p15d', x: 1480, y: 92, w: 20, h: 28 }
+      ],
+      ceilingTraps: [
+        { type: 'icicle', x: 112, y: 60, w: 14, h: 28, triggerX: 56, triggerW: 70 }
+      ],
+      saws: [
+        { kind: 'saw', x: 1568, y: 172, w: 24, h: 24, axis: 'y', range: 24, speed: 2.2, phase: 0 }
+      ],
+      signs: [
+        { x: 56, y: 196, text: 'нора — это\nтелепорт?' },
+        { x: 1450, y: 108, text: 'ещё одна\nнора!' }
+      ],
+      finishes: [makeFinish(1644, 114, { real: true })]
+    },
+
+    // ---------------------------------------------------------
+    // УРОВЕНЬ 16. Пружины + конвейеры + движущаяся платформа.
+    // ---------------------------------------------------------
+    {
+      name: 'Грибной экспресс',
+      width: 1920,
+      spawn: { x: 28, y: 200 },
+      platforms: [
+        ground(0, 150),
+        ground(226, 120, { style: 'conveyor', conveyor: -65 }),
+        plat(398, 204, 96, 12, { style: 'stone' }),
+        plat(528, 140, 100, 14, { style: 'wood' }),
+        ground(830, 60),
+        ground(920, 60, { fake: true, fakeDelay: 0.22 }),
+        ground(1010, 100, { style: 'conveyor', conveyor: 70 }),
+        plat(1148, 168, 96, 14, { style: 'stone' }),
+        plat(1320, 200, 70, 12, { style: 'stone' }),
+        ground(1440, 100),
+        ground(1600, 280)
+      ],
+      bouncePads: [
+        { x: 110, y: 232, w: 40, h: 10, power: 500 },
+        { x: 454, y: 204, w: 40, h: 10, power: 480 },
+        { x: 1070, y: 232, w: 40, h: 10, power: 500 }
+      ],
+      movingPlatforms: [
+        { x: 690, y: 170, w: 56, h: 12, axis: 'x', range: 36, speed: 1.4, phase: 0, style: 'wood' }
+      ],
+      popSpikes: [
+        { x: 264, baseY: 232, w: 22, h: 18, triggerX: 230, triggerW: 70 }
+      ],
+      hazards: [
+        spike(1704, 214, 22, 18)
+      ],
+      saws: [
+        { kind: 'saw', x: 1660, y: 182, w: 24, h: 24, axis: 'y', range: 28, speed: 2.0, phase: 0 }
+      ],
+      signs: [
+        { x: 30, y: 196, text: 'гриб + лента =\nвеселье' },
+        { x: 1180, y: 152, text: 'ещё рывок!' }
+      ],
+      finishes: [makeFinish(1760, 196, { real: true })]
+    },
+
+    // ---------------------------------------------------------
+    // УРОВЕНЬ 17. Ветер, лазеры, движущиеся платформы и пила.
+    // ---------------------------------------------------------
+    {
+      name: 'Ветер и лазеры',
+      width: 1960,
+      spawn: { x: 28, y: 200 },
+      platforms: [
+        ground(0, 180),
+        ground(270, 200),
+        ground(528, 150),
+        plat(760, 140, 90, 14, { style: 'stone' }),
+        plat(1040, 180, 80, 12, { style: 'stone' }),
+        ground(1190, 160),
+        ground(1408, 140),
+        ground(1640, 260)
+      ],
+      movingPlatforms: [
+        { x: 900, y: 170, w: 56, h: 12, axis: 'x', range: 34, speed: 1.5, phase: 0, style: 'wood' }
+      ],
+      windZones: [
+        { x: 180, y: 20, w: 190, h: 250, fx: 120, fy: 0 },
+        { x: 665, y: 10, w: 140, h: 260, fx: 0, fy: -500 },
+        { x: 1190, y: 0, w: 60, h: 270, fx: -80, fy: 0 },
+        { x: 1540, y: 20, w: 160, h: 250, fx: 70, fy: -420 }
+      ],
+      lasers: [
+        { x: 408, y: 40, w: 6, h: 192, period: 2.0, onTime: 0.9, offset: 0.0 },
+        { x: 1160, y: 60, w: 6, h: 172, period: 1.8, onTime: 0.8, offset: 0.3 }
+      ],
+      ceilingTraps: [
+        { type: 'icicle', x: 452, y: 60, w: 14, h: 28, triggerX: 392, triggerW: 60 }
+      ],
+      hazards: [
+        spike(1740, 214, 22, 18)
+      ],
+      signs: [
+        { x: 40, y: 196, text: 'ветер в спину —\nи вперёд' },
+        { x: 548, y: 196, text: 'в струе прыжок\nвзлетает выше' },
+        { x: 1082, y: 166, text: 'жди луч' },
+        { x: 1212, y: 196, text: 'ветер против —\nтерпение' },
+        { x: 1648, y: 196, text: 'финиш за\nшипами' }
+      ],
+      finishes: [makeFinish(1830, 196, { real: true })]
+    },
+
+    // ---------------------------------------------------------
+    // УРОВЕНЬ 18. Портал, кнопка с воротами и переворотом управления,
+    // ложная дверь и пила перед финишем.
+    // ---------------------------------------------------------
+    {
+      name: 'Кнопки и поры',
+      width: 1920,
+      spawn: { x: 28, y: 200 },
+      platforms: [
+        ground(0, 240),
+        plat(520, 160, 100, 14, { style: 'stone' }),
+        ground(790, 420),
+        plat(1000, 140, 16, 92, { style: 'gate', gateId: 'g18' }),
+        ground(1270, 56),
+        ground(1354, 64, { fake: true, fakeDelay: 0.24 }),
+        ground(1446, 120),
+        plat(1620, 140, 100, 14, { style: 'stone' }),
+        plat(1770, 160, 100, 14, { style: 'wood' })
+      ],
+      movingPlatforms: [
+        { x: 672, y: 190, w: 56, h: 12, axis: 'x', range: 34, speed: 1.4, phase: 0, style: 'wood' }
+      ],
+      portals: [
+        { id: 'p18a', x: 196, y: 204, w: 20, h: 28, target: 'p18b' },
+        { id: 'p18b', x: 560, y: 132, w: 20, h: 28 },
+        { id: 'p18c', x: 1500, y: 204, w: 20, h: 28, target: 'p18d', toast: 'Нора снова выручила.' },
+        { id: 'p18d', x: 1660, y: 112, w: 20, h: 28 }
+      ],
+      buttons: [
+        { id: 'b18', x: 940, y: 222, w: 20, h: 10, gate: 'g18', effect: 'reverse', duration: 2.4 }
+      ],
+      hazards: [
+        spike(1110, 214, 22, 18)
+      ],
+      saws: [
+        { kind: 'saw', x: 1736, y: 146, w: 24, h: 24, axis: 'y', range: 18, speed: 2.4, phase: 0 }
+      ],
+      signs: [
+        { x: 134, y: 196, text: 'эта дверь —\nобманка' },
+        { x: 810, y: 196, text: 'кнопка открывает\nи путает' },
+        { x: 1452, y: 196, text: 'лента? нет,\nпросто пол' }
+      ],
+      finishes: [
+        makeFinish(88, 196, { fake: true, teleport: { x: 30, y: 200 } }),
+        makeFinish(1812, 124, { real: true })
+      ]
+    },
+
+    // ---------------------------------------------------------
+    // УРОВЕНЬ 19. Паркур по крышам: движущаяся платформа, пружины,
+    // пилы, сосулька и исчезающий пол.
+    // ---------------------------------------------------------
+    {
+      name: 'Забег по крышам',
+      width: 1900,
+      spawn: { x: 28, y: 200 },
+      platforms: [
+        ground(0, 140),
+        plat(330, 200, 60, 12, { style: 'stone' }),
+        plat(450, 176, 50, 12, { style: 'stone' }),
+        plat(556, 190, 44, 12, { style: 'wood' }),
+        ground(650, 130),
+        plat(824, 168, 82, 14, { style: 'stone' }),
+        plat(986, 190, 56, 12, { style: 'wood' }),
+        plat(1090, 172, 46, 12, { style: 'stone' }),
+        ground(1186, 60),
+        ground(1272, 74, { fake: true, fakeDelay: 0.22 }),
+        ground(1372, 160),
+        plat(1572, 150, 98, 14, { style: 'stone' }),
+        ground(1720, 150)
+      ],
+      movingPlatforms: [
+        { x: 196, y: 215, w: 54, h: 12, axis: 'x', range: 24, speed: 1.3, phase: 0, style: 'wood' }
+      ],
+      bouncePads: [
+        { x: 736, y: 232, w: 40, h: 10, power: 500 },
+        { x: 1484, y: 232, w: 40, h: 10, power: 520 }
+      ],
+      ceilingTraps: [
+        { type: 'icicle', x: 744, y: 60, w: 14, h: 28, triggerX: 690, triggerW: 60 }
+      ],
+      saws: [
+        { kind: 'saw', x: 944, y: 156, w: 24, h: 24, axis: 'y', range: 28, speed: 2.2, phase: 0 },
+        { kind: 'saw', x: 1440, y: 180, w: 24, h: 24, axis: 'y', range: 24, speed: 2.0, phase: 0 }
+      ],
+      signs: [
+        { x: 34, y: 196, text: 'крыши, пилы\nи немного нервов' },
+        { x: 656, y: 196, text: 'сосулька!\nне зевай' },
+        { x: 1380, y: 196, text: 'прыгай с гриба!' }
+      ],
+      finishes: [makeFinish(1780, 196, { real: true })]
+    },
+
+    // ---------------------------------------------------------
+    // УРОВЕНЬ 20. Ледяная точность: узкие платформы, ложный пол,
+    // лазер-ворота, горизонтальный луч и ложная дверь.
+    // ---------------------------------------------------------
+    {
+      name: 'Ледяная точность',
+      width: 1700,
+      spawn: { x: 28, y: 200 },
+      platforms: [
+        ground(0, 130),
+        plat(176, 215, 44, 12, { style: 'ice' }),
+        plat(262, 198, 38, 12, { style: 'ice' }),
+        plat(342, 215, 44, 12, { style: 'stone' }),
+        plat(428, 200, 40, 12, { fakeSafe: true, fakeDelay: 0.16, style: 'stone' }),
+        plat(510, 212, 40, 12, { style: 'ice' }),
+        plat(592, 196, 40, 12, { style: 'wood' }),
+        ground(700, 160),
+        plat(910, 200, 46, 12, { style: 'ice' }),
+        plat(1018, 212, 42, 12, { style: 'stone' }),
+        plat(1114, 220, 120, 12, { style: 'ice' }),
+        ground(1288, 140),
+        ground(1480, 200)
+      ],
+      lasers: [
+        { x: 668, y: 50, w: 6, h: 182, period: 1.6, onTime: 0.7, offset: 0.2 },
+        { x: 1000, y: 166, w: 170, h: 6, period: 2.2, onTime: 1.0, offset: 0.0 }
+      ],
+      popSpikes: [
+        { x: 760, baseY: 232, w: 22, h: 18, triggerX: 722, triggerW: 44 }
+      ],
+      saws: [
+        { kind: 'saw', x: 1332, y: 182, w: 24, h: 24, axis: 'y', range: 28, speed: 2.2, phase: 0 }
+      ],
+      signs: [
+        { x: 30, y: 196, text: 'лёд — не скользко,\nпросто узко' },
+        { x: 1492, y: 196, text: 'дверь?\nопять?..' }
+      ],
+      finishes: [
+        makeFinish(1372, 196, { fake: true, teleport: { x: 1120, y: 200 } }),
+        makeFinish(1560, 196, { real: true })
+      ]
+    },
+
+    // ---------------------------------------------------------
+    // УРОВЕНЬ 21. Обратный отсчёт: нора, ключ запускает таймер
+    // исчезающей платформы, кнопка с воротами и переворотом.
+    // ---------------------------------------------------------
+    {
+      name: 'Обратный отсчёт',
+      width: 2000,
+      spawn: { x: 28, y: 200 },
+      platforms: [
+        ground(0, 170),
+        plat(560, 156, 100, 14, { style: 'stone' }),
+        plat(710, 188, 90, 12, { id: 'p21', style: 'stone', collapseDelay: 1.5 }),
+        ground(850, 140),
+        ground(1050, 200),
+        plat(1196, 140, 16, 92, { style: 'gate', gateId: 'g21' }),
+        ground(1308, 120),
+        plat(1480, 128, 100, 14, { style: 'wood' }),
+        plat(1634, 160, 64, 12, { style: 'ice' }),
+        ground(1740, 220)
+      ],
+      portals: [
+        { id: 'p21a', x: 112, y: 204, w: 20, h: 28, target: 'p21b' },
+        { id: 'p21b', x: 600, y: 128, w: 20, h: 28 },
+        { id: 'p21c', x: 1380, y: 204, w: 20, h: 28, target: 'p21d', toast: 'Нора! Прямо к финишу.' },
+        { id: 'p21d', x: 1520, y: 100, w: 20, h: 28 }
+      ],
+      collectibles: [
+        { type: 'key', x: 628, y: 132, w: 14, h: 14, target: 'p21', collapseDelay: 1.5 }
+      ],
+      buttons: [
+        { id: 'b21', x: 1090, y: 222, w: 20, h: 10, gate: 'g21', effect: 'reverse', duration: 2.2 }
+      ],
+      ceilingTraps: [
+        { type: 'block', x: 1760, y: 60, w: 28, h: 28, triggerX: 1700, triggerW: 60 }
+      ],
+      saws: [
+        { kind: 'saw', x: 1706, y: 150, w: 24, h: 24, axis: 'y', range: 26, speed: 2.2, phase: 0 }
+      ],
+      signs: [
+        { x: 28, y: 196, text: 'нора, ключ,\nкнопка...' },
+        { x: 856, y: 196, text: 'ключ запустил\nтаймер!' },
+        { x: 1756, y: 196, text: 'финиш!\nнаконец-то' }
+      ],
+      finishes: [makeFinish(1860, 196, { real: true })]
+    },
+
+    // ---------------------------------------------------------
+    // УРОВЕНЬ 22. Кошмарный сон. Лазеры, пружина, конвейеры,
+    // восходящий поток, ложная плита, падающий блок, кнопка-
+    // перевёртыш и нора-порталы.
+    // ---------------------------------------------------------
+    {
+      name: 'Кошмарный сон',
+      width: 2740,
+      spawn: { x: 28, y: 200 },
+      platforms: [
+        ground(0, 200),
+        plat(258, 212, 76, 12, { style: 'stone' }),
+        plat(368, 128, 98, 14, { style: 'wood' }),
+        ground(548, 170, { style: 'conveyor', conveyor: -70 }),
+        ground(760, 90),
+        plat(950, 150, 100, 14, { style: 'stone' }),
+        ground(1140, 160),
+        plat(1358, 196, 92, 12, { style: 'conveyor', conveyor: 55 }),
+        plat(1514, 160, 88, 12, { style: 'stone' }),
+        plat(1662, 142, 66, 12, { fakeSafe: true, fakeDelay: 0.28, style: 'stone' }),
+        ground(1744, 170),
+        plat(1850, 140, 16, 92, { style: 'gate', gateId: 'g22' }),
+        plat(1974, 206, 70, 12, { style: 'stone' }),
+        plat(2180, 120, 86, 12, { style: 'wood' }),
+        plat(2326, 176, 86, 12, { style: 'conveyor', conveyor: -60 }),
+        plat(2470, 206, 80, 12, { style: 'stone' }),
+        ground(2608, 100)
+      ],
+      bouncePads: [
+        { x: 288, y: 212, w: 40, h: 10, power: 500 }
+      ],
+      lasers: [
+        { x: 104, y: 40, w: 6, h: 192, period: 1.9, onTime: 0.8, offset: 0.25 },
+        { x: 812, y: 40, w: 6, h: 192, period: 2.0, onTime: 0.75, offset: 0.1 },
+        { x: 1082, y: 50, w: 6, h: 182, period: 2.2, onTime: 0.85, offset: 0.6 }
+      ],
+      windZones: [
+        { x: 850, y: 0, w: 160, h: 270, fx: 0, fy: -500 }
+      ],
+      popSpikes: [
+        { x: 648, baseY: 232, w: 22, h: 18, triggerX: 612, triggerW: 30 }
+      ],
+      ceilingTraps: [
+        { type: 'block', x: 1236, y: 60, w: 30, h: 30, triggerX: 1178, triggerW: 44 }
+      ],
+      buttons: [
+        { id: 'b22', x: 1796, y: 222, w: 20, h: 10, gate: 'g22', effect: 'reverse', duration: 1.0 }
+      ],
+      portals: [
+        { id: 'p22a', x: 2004, y: 178, w: 20, h: 28, target: 'p22b', toast: 'Нора! Не задавай вопросов.' },
+        { id: 'p22b', x: 2206, y: 92, w: 20, h: 28 }
+      ],
+      signs: [
+        { x: 16, y: 196, text: 'жди паузу\nи прыгай' },
+        { x: 552, y: 196, text: 'лента назад —\nне расслабляйся' },
+        { x: 1146, y: 196, text: 'блок! замри\nна секунду' },
+        { x: 1750, y: 196, text: 'стена исчезнет.\nклавиши — нет' }
+      ],
+      finishes: [makeFinish(2648, 196, { real: true })]
+    },
+
+    // ---------------------------------------------------------
+    // УРОВЕНЬ 23. Последнее испытание. Движущаяся платформа, лента
+    // с шипами, лазер, попутный ветер, портал, ложная дверь, ключ
+    // с таймером, кнопка-перевёртыш и ещё одна пара лазеров.
+    // ---------------------------------------------------------
+    {
+      name: 'Последнее испытание',
+      width: 3050,
+      spawn: { x: 28, y: 200 },
+      platforms: [
+        ground(0, 150),
+        plat(310, 190, 80, 12, { style: 'stone' }),
+        plat(438, 178, 140, 12, { style: 'conveyor', conveyor: -65 }),
+        ground(620, 160),
+        plat(890, 188, 96, 14, { style: 'stone' }),
+        plat(1036, 170, 80, 12, { style: 'wood' }),
+        ground(1186, 110),
+        plat(1300, 128, 96, 14, { style: 'wood' }),
+        plat(1560, 120, 90, 12, { style: 'wood' }),
+        plat(1710, 152, 84, 12, { style: 'stone' }),
+        plat(1852, 178, 84, 12, { fakeSafe: true, fakeDelay: 0.26, style: 'stone' }),
+        ground(1950, 180),
+        plat(2056, 140, 16, 92, { style: 'gate', gateId: 'g23' }),
+        plat(2188, 200, 80, 12, { style: 'stone' }),
+        plat(2326, 190, 90, 12, { id: 'p23col', style: 'stone', collapseDelay: 1.9 }),
+        ground(2470, 210),
+        plat(2740, 204, 86, 12, { style: 'stone' }),
+        ground(2884, 140)
+      ],
+      movingPlatforms: [
+        { x: 196, y: 214, w: 54, h: 12, axis: 'x', range: 22, speed: 1.5, phase: 0, style: 'wood' }
+      ],
+      bouncePads: [
+        { x: 1232, y: 232, w: 40, h: 10, power: 500 }
+      ],
+      lasers: [
+        { x: 690, y: 40, w: 6, h: 192, period: 1.9, onTime: 0.75, offset: 0.35 },
+        { x: 2158, y: 50, w: 6, h: 182, period: 2.0, onTime: 0.8, offset: 0.2 },
+        { x: 2540, y: 40, w: 6, h: 192, period: 1.8, onTime: 0.7, offset: 0.2 }
+      ],
+      windZones: [
+        { x: 780, y: 20, w: 200, h: 250, fx: 125, fy: 0 }
+      ],
+      popSpikes: [
+        { x: 504, baseY: 178, w: 22, h: 16, triggerX: 448, triggerW: 24 },
+        { x: 2590, baseY: 232, w: 22, h: 18, triggerX: 2560, triggerW: 26 }
+      ],
+      buttons: [
+        { id: 'b23', x: 2004, y: 222, w: 20, h: 10, gate: 'g23', effect: 'reverse', duration: 1.0 }
+      ],
+      collectibles: [
+        { type: 'key', x: 2222, y: 176, w: 14, h: 14, target: 'p23col', collapseDelay: 1.9 }
+      ],
+      portals: [
+        { id: 'p23a', x: 1352, y: 100, w: 20, h: 28, target: 'p23b', toast: 'Нора! Через пропасть.' },
+        { id: 'p23b', x: 1590, y: 92, w: 20, h: 28 }
+      ],
+      signs: [
+        { x: 34, y: 196, text: 'движется —\nзначит живое' },
+        { x: 624, y: 196, text: 'жди луч' },
+        { x: 706, y: 196, text: 'ветер в спину!\nпрыгай с края' },
+        { x: 1956, y: 196, text: 'кнопка снова\nпутает клавиши' },
+        { x: 2196, y: 164, text: 'ключ тикает.\nбеги!' }
+      ],
+      finishes: [makeFinish(2920, 196, { real: true })]
+    },
+
+    // ---------------------------------------------------------
+    // УРОВЕНЬ 24. ФИНАЛЬНЫЙ ГАУНТЛЕТ. Четыре фазы.
+    // Фаза 1 — разогрев: шипы, пружина, попутный ветер, лента.
+    // Ложный финиш запускает финальную последовательность.
+    // Фаза 2 — лазер, лента с шипами, пила в яме, восходящий поток.
+    // Фаза 3 — кнопка-перевёртыш, портал, спуск по платформам.
+    // Фаза 4 — лазер, мощная пружина, ключ с таймером, падающий
+    //          блок, сердце-снаряд и настоящий финиш.
+    // ---------------------------------------------------------
+    {
+      name: 'Финальный гаунтлет',
+      width: 4060,
+      spawn: { x: 28, y: 200 },
+      platforms: [
+        // Фаза 1.
+        ground(0, 170),
+        plat(210, 124, 100, 14, { style: 'stone' }),
+        plat(430, 150, 110, 14, { style: 'wood' }),
+        ground(600, 180, { style: 'conveyor', conveyor: 60 }),
+        plat(838, 190, 90, 12, { style: 'stone' }),
+        ground(970, 150),
+
+        // Фаза 2 (появляется после ложного финиша).
+        plat(1180, 190, 86, 12, { style: 'stone', finalOnly: true }),
+        plat(1310, 170, 140, 12, { style: 'conveyor', conveyor: -60, finalOnly: true }),
+        plat(1500, 148, 90, 12, { style: 'stone', finalOnly: true }),
+        plat(1660, 176, 96, 12, { style: 'stone', finalOnly: true }),
+        plat(1880, 96, 100, 14, { style: 'wood', finalOnly: true }),
+
+        // Фаза 3.
+        plat(2036, 152, 88, 12, { style: 'stone', finalOnly: true }),
+        ground(2184, 150, { finalOnly: true }),
+        plat(2300, 140, 16, 92, { style: 'gate', gateId: 'g24', finalOnly: true }),
+        plat(2392, 204, 84, 12, { style: 'stone', finalOnly: true }),
+        plat(2760, 160, 96, 14, { style: 'wood', finalOnly: true }),
+
+        // Фаза 4.
+        ground(2912, 200, { finalOnly: true }),
+        plat(3144, 116, 106, 14, { style: 'stone', finalOnly: true }),
+        plat(3304, 160, 88, 12, { id: 'p24col', style: 'ice', collapseDelay: 1.9, finalOnly: true }),
+        ground(3440, 160, { finalOnly: true }),
+        plat(3658, 198, 80, 12, { style: 'wood', finalOnly: true }),
+        ground(3780, 250, { finalOnly: true })
+      ],
+      bouncePads: [
+        { x: 134, y: 232, w: 40, h: 10, power: 500 },
+        { x: 3070, y: 232, w: 40, h: 10, power: 520, finalOnly: true }
+      ],
+      lasers: [
+        { x: 1154, y: 50, w: 6, h: 182, period: 1.7, onTime: 0.65, offset: 0.3, finalOnly: true },
+        { x: 3010, y: 40, w: 6, h: 192, period: 1.5, onTime: 0.6, offset: 0.15, finalOnly: true }
+      ],
+      windZones: [
+        { x: 300, y: 20, w: 180, h: 250, fx: 110, fy: 0 },
+        { x: 1740, y: 0, w: 210, h: 270, fx: 0, fy: -500 }
+      ],
+      popSpikes: [
+        { x: 96, baseY: 232, w: 22, h: 18, triggerX: 58, triggerW: 28 },
+        { x: 1372, baseY: 170, w: 22, h: 18, triggerX: 1334, triggerW: 26 }
+      ],
+      saws: [
+        { kind: 'saw', x: 1610, y: 150, w: 24, h: 24, axis: 'y', range: 14, speed: 2.4, phase: 0, finalOnly: true }
+      ],
+      ceilingTraps: [
+        { type: 'block', x: 3516, y: 60, w: 32, h: 32, triggerX: 3452, triggerW: 44, finalOnly: true }
+      ],
+      launchers: [
+        { x: 3716, y: 160, w: 12, h: 24, dir: -1, triggerX: 3560, triggerW: 110, interval: 1.4, finalOnly: true }
+      ],
+      buttons: [
+        { id: 'b24', x: 2246, y: 222, w: 20, h: 10, gate: 'g24', effect: 'reverse', duration: 1.0 }
+      ],
+      collectibles: [
+        { type: 'key', x: 3208, y: 92, w: 14, h: 14, target: 'p24col', collapseDelay: 1.9 }
+      ],
+      portals: [
+        { id: 'p24a', x: 2432, y: 176, w: 20, h: 28, target: 'p24b', toast: 'Нора! Прямо в следующий кошмар.' },
+        { id: 'p24b', x: 2796, y: 132, w: 20, h: 28 }
+      ],
+      signs: [
+        { x: 26, y: 196, text: 'ФАЗА 1\nразогрев' },
+        { x: 1078, y: 196, text: 'ФАЗА 2\nточность' },
+        { x: 2190, y: 196, text: 'ФАЗА 3\nноры и клавиши' },
+        { x: 2920, y: 196, text: 'ФАЗА 4\nфинал' },
+        { x: 3444, y: 196, text: 'блок впереди.\nне спеши' },
+        { x: 3612, y: 196, text: 'сердечко летит —\nподожди' },
+        { x: 3924, y: 196, text: 'ты дошла!\nя верила' }
+      ],
+      finishes: [
+        makeFinish(1000, 196, { fake: true, triggersFinal: true }),
+        makeFinish(3856, 196, { real: true, hiddenUntilFinal: true })
       ]
     }
   ];
@@ -1735,6 +2411,22 @@
       if (!this.ctx) return;
       this.tone(880, null, 0.08, 'triangle', 0.11, 1320);
       this.tone(1320, null, 0.12, 'triangle', 0.07, 1760);
+    },
+    bounce() {
+      if (!this.ctx) return;
+      this.tone(180, null, 0.16, 'triangle', 0.14, 640);
+      this.tone(360, null, 0.14, 'square', 0.06, 900);
+    },
+    teleport() {
+      if (!this.ctx) return;
+      const now = this.ctx.currentTime;
+      [420, 560, 740, 980].forEach((f, i) => {
+        this.tone(f, now + i * 0.035, 0.12, 'triangle', 0.09, f * 1.25);
+      });
+    },
+    zap() {
+      if (!this.ctx) return;
+      this.tone(70, null, 0.07, 'square', 0.035, 110);
     },
     levelWin() {
       if (!this.ctx) return;
@@ -1887,6 +2579,29 @@
     }));
 
     lvl.projectiles = [];
+    lvl.bouncePads = (lvl.bouncePads || []).map((b, i) => ({
+      ...b,
+      id: b.id || ('bp' + i),
+      w: b.w || 40,
+      h: b.h || 10,
+      oneWay: true,
+      active: b.finalOnly ? false : true,
+      bouncePower: b.power || 500,
+      anim: 0
+    }));
+    lvl.lasers = (lvl.lasers || []).map((l) => ({
+      ...l,
+      w: l.w || 6,
+      h: l.h || 6,
+      period: l.period || 2.2,
+      onTime: l.onTime || 1.0,
+      offset: l.offset || 0,
+      active: l.finalOnly ? false : true,
+      t: 0,
+      wasOn: false
+    }));
+    lvl.windZones = (lvl.windZones || []).map((z) => ({ fx: 0, fy: 0, ...z }));
+    lvl.portals = (lvl.portals || []).map((pt, i) => ({ w: 20, h: 28, ...pt, t: i * 0.7 }));
     lvl.hazards = lvl.hazards || [];
     lvl.signs = lvl.signs || [];
     lvl.buttons = lvl.buttons || [];
@@ -1915,9 +2630,11 @@
       groundPlatform: null,
       coyote: 0,
       jumpBuffer: 0,
+      jumpCut: false,
       facing: 1,
       animTime: 0,
       controlsReversed: 0,
+      portalCooldown: 0,
       alive: true
     };
   }
@@ -2049,6 +2766,33 @@
     }
   }
 
+  function laserIsOn(l) {
+    return mod(l.t + (l.offset || 0), l.period) < l.onTime;
+  }
+
+  function updateBouncePads(dt) {
+    const lvl = game.level;
+    if (!lvl) return;
+    for (const b of lvl.bouncePads) {
+      if (b.anim > 0) b.anim = Math.max(0, b.anim - dt * 5);
+    }
+  }
+
+  function updateLasers(dt) {
+    const lvl = game.level;
+    if (!lvl) return;
+    for (const l of lvl.lasers) {
+      if (!l.active) continue;
+      l.t += dt;
+      const on = laserIsOn(l);
+      if (on && !l.wasOn) {
+        const screenX = l.x - game.cameraX;
+        if (screenX > -40 && screenX < VIEW_W + 40 && game.state === 'playing') Sound.zap();
+      }
+      l.wasOn = on;
+    }
+  }
+
   function updateCeilingTraps(dt) {
     const lvl = game.level;
     if (!lvl) return;
@@ -2172,7 +2916,9 @@
     const lvl = game.level;
     if (!lvl) return;
 
-    const solids = lvl.platforms.concat(lvl.movingPlatforms);
+    // Пружины проверяем первыми: иначе обычный пол под ними «съедает»
+    // касание, и гриб не срабатывает.
+    const solids = lvl.bouncePads.concat(lvl.platforms, lvl.movingPlatforms);
 
     // --- Движение по X и разрешение коллизий ---
     p.x += p.vx * dt;
@@ -2203,10 +2949,22 @@
         p.vy = 0;
         p.onGround = true;
         p.groundPlatform = plat;
+        p.jumpCut = false;
+        if (plat.bouncePower) {
+          // Пружина/гриб: вместо остановки подбрасываем котика вверх.
+          p.vy = -plat.bouncePower;
+          p.onGround = false;
+          p.groundPlatform = null;
+          p.coyote = 0;
+          plat.anim = 1;
+          Sound.bounce();
+          burst(plat.x + plat.w / 2, plat.y, 5, ['#ff6b7a', '#ffd166', '#fff8ea'], 60, 120, 0.35, 2);
+        }
       } else if (!plat.oneWay && p.vy < 0) {
         // Удар головой в потолок/блок.
         p.y = plat.y + plat.h;
         p.vy = 0;
+        p.jumpCut = false;
       }
     }
 
@@ -2222,6 +2980,7 @@
     p.jumpBuffer = Math.max(0, p.jumpBuffer - dt);
     p.coyote = p.onGround ? 0.08 : Math.max(0, p.coyote - dt);
     p.controlsReversed = Math.max(0, p.controlsReversed - dt);
+    p.portalCooldown = Math.max(0, p.portalCooldown - dt);
 
     let dir = 0;
     if (keys.left) dir -= 1;
@@ -2230,10 +2989,22 @@
     p.vx = dir * MOVE_SPEED;
     if (dir !== 0) p.facing = dir;
 
+    // Ветер: горизонтальная сила меняет скорость бега, вертикальная — гравитацию.
+    let windX = 0;
+    let windY = 0;
+    for (const z of lvl.windZones) {
+      if (overlap(p, z)) {
+        windX += z.fx || 0;
+        windY += z.fy || 0;
+      }
+    }
+    p.vx += windX;
+
     // Прыжок: только при касании земли/после coyote-времени.
     // Зажатие не даёт бесконечный прыжок, потому что jumpBuffer сбрасывается.
     if (p.jumpBuffer > 0 && (p.onGround || p.coyote > 0)) {
       p.vy = JUMP_SPEED;
+      p.jumpCut = true;
       p.onGround = false;
       p.coyote = 0;
       p.jumpBuffer = 0;
@@ -2242,10 +3013,19 @@
     }
 
     // Переменная высота прыжка: отпустил клавишу — прыжок короче.
-    if (!keys.jump && p.vy < -120) p.vy = -120;
+    // Отскок от гриба не обрезаем: это не обычный прыжок.
+    if (p.jumpCut && !keys.jump && p.vy < -120) {
+      p.vy = -120;
+      p.jumpCut = false;
+    }
 
-    p.vy = Math.min(p.vy + GRAVITY * dt, MAX_FALL);
+    p.vy = Math.min(p.vy + (GRAVITY + windY) * dt, MAX_FALL);
     moveAndCollide(p, dt);
+
+    // Конвейерная лента двигает котика, пока он стоит на ней.
+    if (p.onGround && p.groundPlatform && p.groundPlatform.conveyor) {
+      p.x = clamp(p.x + p.groundPlatform.conveyor * dt, 0, Math.max(0, lvl.width - p.w));
+    }
 
     p.animTime += dt * (Math.abs(p.vx) > 1 ? 1 : 0.45);
     if (p.y > VIEW_H + 50) die();
@@ -2331,6 +3111,32 @@
       if (target) target.collapseTimer = c.collapseDelay || 0.8;
     }
 
+    // Норы-порталы: вход с target переносит к выходу с нужным id.
+    if (p.portalCooldown <= 0) {
+      for (const pt of lvl.portals) {
+        if (!pt.target || !overlap(p, pt)) continue;
+        const dest = lvl.portals.find((x) => x.id === pt.target);
+        if (!dest) continue;
+        const fromX = pt.x + pt.w / 2;
+        const fromY = pt.y + pt.h / 2;
+        p.x = dest.x + (dest.w - p.w) / 2;
+        p.y = dest.y + dest.h - p.h;
+        p.vx = 0;
+        p.vy = 0;
+        p.onGround = false;
+        p.groundPlatform = null;
+        p.jumpCut = false;
+        p.portalCooldown = 0.7;
+        game.flash = 0.22;
+        game.shake = 4;
+        burst(fromX, fromY, 10, ['#7b6cf6', '#bfefff', '#ffd166'], 90, 40, 0.5, 2);
+        burst(dest.x + dest.w / 2, dest.y + dest.h / 2, 10, ['#6fe3c1', '#fff8ea', '#ff6b7a'], 90, 40, 0.5, 2);
+        Sound.teleport();
+        showGameToast(pt.toast || 'Нора перенесла котика в другое место.', 1.4);
+        break;
+      }
+    }
+
     // Финиши.
     for (const f of lvl.finishes) {
       if (!f.active || f.touched || !overlap(p, f)) continue;
@@ -2359,6 +3165,7 @@
       p.vy = 0;
       p.onGround = false;
       p.groundPlatform = null;
+      p.jumpCut = false;
       showGameToast('Это была не та дверь. Сюрприз!', 1.7);
     }
 
@@ -2374,6 +3181,12 @@
     for (const p of lvl.platforms) {
       if (p.finalOnly) p.active = true;
     }
+    for (const b of lvl.bouncePads) {
+      if (b.finalOnly) b.active = true;
+    }
+    for (const l of lvl.lasers) {
+      if (l.finalOnly) { l.active = true; l.t = 0; l.wasOn = false; }
+    }
     for (const t of lvl.ceilingTraps) {
       if (t.finalOnly) t.active = true;
     }
@@ -2385,7 +3198,7 @@
     }
     game.shake = 12;
     game.flash = 0.4;
-    showGameToast('ФИНАЛЬНАЯ ПОСЛЕДОВАТЕЛЬНОСТЬ: потолок, снаряды, узкая дорожка!', 2.4);
+    showGameToast('ФИНАЛЬНАЯ ПОСЛЕДОВАТЕЛЬНОСТЬ: лазеры, норы и грибы!', 2.4);
     Sound.trap();
   }
 
@@ -2434,6 +3247,16 @@
     // Снаряды.
     for (const pr of lvl.projectiles) {
       if (overlap(p, pr)) {
+        die();
+        return;
+      }
+    }
+
+    // Активные лазерные лучи.
+    for (const l of lvl.lasers) {
+      if (!l.active || !laserIsOn(l)) continue;
+      const beam = { x: l.x + 1, y: l.y + 1, w: l.w - 2, h: l.h - 2 };
+      if (overlap(p, beam)) {
         die();
         return;
       }
@@ -2513,6 +3336,8 @@
     updateSaws(dt);
     updateCeilingTraps(dt);
     updateLaunchers(dt);
+    updateBouncePads(dt);
+    updateLasers(dt);
     updateTriggersBefore(dt);
     updatePlayer(dt);
     if (game.state !== 'playing') return; // мог умереть от падения
@@ -2541,6 +3366,153 @@
     eye: '#2a1730',
     blush: '#ff7f95'
   };
+
+  // ---------- Чёткий растровый пиксельный шрифт для надписей на Canvas ----------
+  // Каждый глиф — 7 строк из '#' и '.'. Ширина строки = ширина глифа.
+  // Никакого сглаживания: буквы рисуются квадратиками fillRect, поэтому
+  // остаются резкими и на десктопе, и на телефоне.
+  const BITMAP_FONT = {
+    ' ': '.../.../.../.../.../.../...',
+    'А': '.###./#...#/#...#/#####/#...#/#...#/#...#',
+    'Б': '####./#..../#..../####./#...#/#...#/####.',
+    'В': '####./#...#/#...#/####./#...#/#...#/####.',
+    'Г': '#####/#..../#..../#..../#..../#..../#....',
+    'Д': '.###./.#..#/.#..#/.#..#/.#..#/#####/#...#',
+    'Е': '#####/#..../#..../####./#..../#..../#####',
+    'Ё': '.#.#./#####/#..../####./#..../#..../#####',
+    'Ж': '#.#.#/#.#.#/#.#.#/#####/#.#.#/#.#.#/#.#.#',
+    'З': '.###./#...#/....#/..##./....#/#...#/.###.',
+    'И': '#...#/#...#/#..##/#.#.#/##..#/#...#/#...#',
+    'Й': '.#.#./#...#/#..##/#.#.#/##..#/#...#/#...#',
+    'К': '#...#/#..#./#.#../##.../#.#../#..#./#...#',
+    'Л': '..###/.#..#/.#..#/.#..#/.#..#/.#..#/#...#',
+    'М': '#...#/##.##/#.#.#/#.#.#/#...#/#...#/#...#',
+    'Н': '#...#/#...#/#...#/#####/#...#/#...#/#...#',
+    'О': '.###./#...#/#...#/#...#/#...#/#...#/.###.',
+    'П': '#####/#...#/#...#/#...#/#...#/#...#/#...#',
+    'Р': '####./#...#/#...#/####./#..../#..../#....',
+    'С': '.###./#...#/#..../#..../#..../#...#/.###.',
+    'Т': '#####/..#../..#../..#../..#../..#../..#..',
+    'У': '#...#/#...#/.#.#./..#../..#../..#../..#..',
+    'Ф': '..#../.###./#.#.#/#.#.#/.###./..#../..#..',
+    'Х': '#...#/#...#/.#.#./..#../.#.#./#...#/#...#',
+    'Ц': '#..#./#..#./#..#./#..#./#..#./#####/....#',
+    'Ч': '#...#/#...#/#...#/.####/....#/....#/....#',
+    'Ш': '#.#.#/#.#.#/#.#.#/#.#.#/#.#.#/#.#.#/#####',
+    'Щ': '#.#.#/#.#.#/#.#.#/#.#.#/#.#.#/#####/....#',
+    'Ъ': '###../..#../..#../.####/.#..#/.#..#/.####',
+    'Ы': '#..##/#...#/#...#/###.#/#.#.#/#...#/####.',
+    'Ь': '#..../#..../#..../####./#...#/#...#/####.',
+    'Э': '.###./#...#/....#/.####/....#/#...#/.###.',
+    'Ю': '#..##/#.#.#/#.#.#/###.#/#.#.#/#.#.#/#..##',
+    'Я': '.####/#...#/#...#/.####/..#.#/.#..#/#...#',
+    'A': '.###./#...#/#...#/#####/#...#/#...#/#...#',
+    'B': '####./#...#/#...#/####./#...#/#...#/####.',
+    'C': '.###./#...#/#..../#..../#..../#...#/.###.',
+    'D': '####./#...#/#...#/#...#/#...#/#...#/####.',
+    'E': '#####/#..../#..../####./#..../#..../#####',
+    'F': '#####/#..../#..../####./#..../#..../#....',
+    'G': '.###./#...#/#..../#.###/#...#/#...#/.###.',
+    'H': '#...#/#...#/#...#/#####/#...#/#...#/#...#',
+    'I': '#####/..#../..#../..#../..#../..#../#####',
+    'J': '..###/...#./...#./...#./...#./#..#./.##..',
+    'K': '#...#/#..#./#.#../##.../#.#../#..#./#...#',
+    'L': '#..../#..../#..../#..../#..../#..../#####',
+    'M': '#...#/##.##/#.#.#/#.#.#/#...#/#...#/#...#',
+    'N': '#...#/##..#/#.#.#/#.#.#/#..##/#...#/#...#',
+    'O': '.###./#...#/#...#/#...#/#...#/#...#/.###.',
+    'P': '####./#...#/#...#/####./#..../#..../#....',
+    'Q': '.###./#...#/#...#/#...#/#.#.#/#..#./.##.#',
+    'R': '####./#...#/#...#/####./#.#../#..#./#...#',
+    'S': '.####/#..../#..../.###./....#/....#/####.',
+    'T': '#####/..#../..#../..#../..#../..#../..#..',
+    'U': '#...#/#...#/#...#/#...#/#...#/#...#/.###.',
+    'V': '#...#/#...#/#...#/#...#/#...#/.#.#./..#..',
+    'W': '#...#/#...#/#...#/#.#.#/#.#.#/##.##/#...#',
+    'X': '#...#/#...#/.#.#./..#../.#.#./#...#/#...#',
+    'Y': '#...#/#...#/.#.#./..#../..#../..#../..#..',
+    'Z': '#####/....#/...#./..#../.#.../#..../#####',
+    '0': '.###./#...#/#..##/#.#.#/##..#/#...#/.###.',
+    '1': '..#../.##../..#../..#../..#../..#../.###.',
+    '2': '.###./#...#/....#/...#./..#../.#.../#####',
+    '3': '#####/...#./..#../...#./....#/#...#/.###.',
+    '4': '...#./..##./.#.#./#..#./#####/...#./...#.',
+    '5': '#####/#..../####./....#/....#/#...#/.###.',
+    '6': '..##./.#.../#..../####./#...#/#...#/.###.',
+    '7': '#####/....#/...#./..#../.#.../.#.../.#...',
+    '8': '.###./#...#/#...#/.###./#...#/#...#/.###.',
+    '9': '.###./#...#/#...#/.####/....#/...#./.##..',
+    '.': './././././#/#',
+    ',': '../../../../../.#/#.',
+    ':': '../../##/../../##/..',
+    '!': '#/#/#/#/#/./#',
+    '?': '.###./#...#/....#/...#./..#../...../..#..',
+    '-': '.../.../.../###/.../.../...',
+    '—': '...../...../...../#####/...../...../.....',
+    '+': '...../..#../..#../#####/..#../..#../.....',
+    '/': '....#/....#/...#./..#../.#.../#..../#....',
+    '(': '..#/.#./#../#../#../.#./..#',
+    ')': '#../.#./..#/..#/..#/.#./#..',
+    '%': '##..#/##.#./...#./..#../.#.../.#.##/#..##',
+    "'": '#/#/././././.',
+    '"': '#.#/#.#/.../.../.../.../...',
+    '·': './././#/././.',
+    '…': '...../...../...../...../...../...../#.#.#',
+    '↑': '..#../.###./#.#.#/..#../..#../..#../..#..',
+    '↓': '..#../..#../..#../..#../#.#.#/.###./..#..',
+    '←': '...../..#../.#.../#####/.#.../..#../.....',
+    '→': '...../..#../...#./#####/...#./..#../.....',
+    '♥': '...../.#.#./#####/#####/.###./..#../.....'
+  };
+  const FONT_H = 7;
+
+  function fontGlyph(ch) {
+    const key = String(ch).toUpperCase();
+    return BITMAP_FONT[key] || BITMAP_FONT[ch] || BITMAP_FONT['?'];
+  }
+
+  function bitmapTextWidth(text, scale = 1) {
+    let w = 0;
+    for (const ch of String(text)) {
+      const rows = fontGlyph(ch).split('/');
+      w += (rows[0].length + 1) * scale;
+    }
+    return Math.max(0, w - scale);
+  }
+
+  function drawBitmapText(text, x, y, scale = 1, color = '#3a2438', align = 'left') {
+    const str = String(text);
+    let cx = Math.round(x);
+    if (align === 'center') cx -= Math.round(bitmapTextWidth(str, scale) / 2);
+    else if (align === 'right') cx -= bitmapTextWidth(str, scale);
+    const cy = Math.round(y);
+    ctx.fillStyle = color;
+    for (const ch of str) {
+      const rows = fontGlyph(ch).split('/');
+      const gw = rows[0].length;
+      if (ch !== ' ') {
+        for (let ry = 0; ry < rows.length; ry++) {
+          const row = rows[ry];
+          let run = 0;
+          for (let rx = 0; rx <= gw; rx++) {
+            if (rx < gw && row[rx] === '#') {
+              run++;
+            } else if (run > 0) {
+              ctx.fillRect(cx + (rx - run) * scale, cy + ry * scale, run * scale, scale);
+              run = 0;
+            }
+          }
+        }
+      }
+      cx += (gw + 1) * scale;
+    }
+  }
+
+  // На узких/сенсорных экранах надписи на дощечках рисуем в 2 раза крупнее.
+  function getTextScale() {
+    const cw = canvas.clientWidth || 960;
+    return cw < 560 ? 2 : 1;
+  }
 
   function showScreen(name) {
     introScreen.classList.add('hidden');
@@ -2622,12 +3594,15 @@
 
   function drawSign(s) {
     const lines = String(s.text || '').split('\n');
-    ctx.font = '7px "Lucida Console", "Courier New", monospace';
-    ctx.textBaseline = 'top';
+    const sc = getTextScale();
+    const lineH = FONT_H * sc;
+    const gap = 2 * sc;
+    const padX = 7;
+    const padY = 5;
     let textW = 0;
-    for (const line of lines) textW = Math.max(textW, ctx.measureText(line).width);
-    const bw = Math.max(46, Math.ceil(textW) + 14);
-    const bh = lines.length * 9 + 10;
+    for (const line of lines) textW = Math.max(textW, bitmapTextWidth(line, sc));
+    const bw = Math.max(46, textW + padX * 2);
+    const bh = lines.length * lineH + (lines.length - 1) * gap + padY * 2;
     const x = Math.round(s.x);
     const y = Math.round(s.y) - bh;
 
@@ -2641,10 +3616,9 @@
     ctx.fillRect(x, y, bw, bh);
     ctx.fillStyle = '#d8b47a';
     ctx.fillRect(x + 2, y + bh - 3, bw - 4, 2);
-    // Текст.
-    ctx.fillStyle = PAL.outline;
+    // Текст: чёткие пиксельные буквы вместо размытого fillText.
     for (let i = 0; i < lines.length; i++) {
-      ctx.fillText(lines[i], x + 7, y + 5 + i * 9);
+      drawBitmapText(lines[i], x + padX, y + padY + i * (lineH + gap), sc, PAL.outline);
     }
   }
 
@@ -2698,6 +3672,26 @@
         ctx.fillRect(x + 8, y + Math.floor(h / 2) - 1, 6, 2);
         ctx.fillRect(x + w - 14, y + Math.floor(h / 2) - 1, 6, 2);
       }
+    } else if (style === 'conveyor') {
+      // Конвейерная лента: тёмное полотно и бегущие шевроны по направлению движения.
+      ctx.fillStyle = PAL.outline;
+      ctx.fillRect(x, y, w, h);
+      ctx.fillStyle = '#44335f';
+      ctx.fillRect(x + 2, y + 2, w - 4, h - 4);
+      ctx.fillStyle = '#5b4b6e';
+      ctx.fillRect(x + 2, y + 2, w - 4, 2);
+      const cdir = (p.conveyor || 0) >= 0 ? 1 : -1;
+      const spacing = 16;
+      const shift = mod((performance.now() / 1000) * Math.max(24, Math.abs(p.conveyor || 50)) * cdir, spacing);
+      const cyMid = y + Math.floor(h / 2);
+      for (let xx = x + 4 + shift - spacing; xx < x + w - 6; xx += spacing) {
+        for (let k = 0; k < 3; k++) {
+          const bx = cdir > 0 ? xx + k * 3 : xx + 6 - k * 3;
+          ctx.fillStyle = '#ffd166';
+          ctx.fillRect(Math.round(bx), cyMid - 4 + k * 2, 2, 2);
+          ctx.fillRect(Math.round(bx), cyMid + 2 - k * 2, 2, 2);
+        }
+      }
     } else if (style === 'ice') {
       ctx.fillStyle = PAL.outline;
       ctx.fillRect(x, y, w, h);
@@ -2749,6 +3743,158 @@
   function drawPlatforms(lvl) {
     for (const p of lvl.platforms) drawPlatform(p, false);
     for (const p of lvl.movingPlatforms) drawPlatform(p, true);
+  }
+
+  function drawBouncePads(lvl) {
+    for (const b of lvl.bouncePads) {
+      if (!b.active) continue;
+      const x = Math.round(b.x);
+      const y = Math.round(b.y);
+      const w = Math.round(b.w);
+      const squash = Math.round((b.anim || 0) * 3);
+      const capH = Math.max(3, 7 - squash);
+      // Основание-крепеж.
+      ctx.fillStyle = PAL.outline;
+      ctx.fillRect(x - 1, y + 7, w + 2, 4);
+      ctx.fillStyle = '#5b4b6e';
+      ctx.fillRect(x + 1, y + 8, w - 2, 2);
+      // Пружинки.
+      ctx.fillStyle = '#ffd166';
+      for (let sx = x + 5; sx < x + w - 4; sx += 8) {
+        ctx.fillRect(sx, y + capH, 3, Math.max(1, 7 - capH));
+      }
+      // Шляпка гриба (верх совпадает с поверхностью отскока).
+      ctx.fillStyle = PAL.outline;
+      ctx.fillRect(x, y, w, capH);
+      ctx.fillStyle = '#ff6b7a';
+      ctx.fillRect(x + 1, y + 1, w - 2, Math.max(1, capH - 1));
+      ctx.fillStyle = '#ffb17a';
+      ctx.fillRect(x + 2, y + 1, Math.max(2, w - 12), 2);
+      ctx.fillStyle = '#fff8ea';
+      ctx.fillRect(x + 5, y + 2, 3, 2);
+      ctx.fillRect(x + w - 13, y + 3, 4, 2);
+      ctx.fillRect(x + Math.floor(w / 2) - 2, y + 1, 3, 2);
+    }
+  }
+
+  function drawPortals(lvl) {
+    const now = performance.now();
+    for (const pt of lvl.portals) {
+      const x = Math.round(pt.x);
+      const y = Math.round(pt.y);
+      const w = Math.round(pt.w);
+      const h = Math.round(pt.h);
+      const t = now / 140 + (pt.t || 0);
+      const pulse = Math.floor(t) % 3;
+      const isEntrance = !!pt.target;
+      // Сияние вокруг норы.
+      ctx.fillStyle = isEntrance ? 'rgba(255,107,122,.22)' : 'rgba(111,227,193,.22)';
+      ctx.fillRect(x - 3, y - 3, w + 6, h + 6);
+      // Рамка-арка.
+      ctx.fillStyle = PAL.outline;
+      ctx.fillRect(x, y, w, h);
+      ctx.fillStyle = isEntrance ? '#ff6b7a' : '#6fe3c1';
+      ctx.fillRect(x + 2, y + 2, w - 4, 5);
+      ctx.fillRect(x, y + 5, 3, h - 5);
+      ctx.fillRect(x + w - 3, y + 5, 3, h - 5);
+      ctx.fillStyle = PAL.outline;
+      ctx.fillRect(x + 3, y + 7, w - 6, h - 7);
+      ctx.fillStyle = '#1a1230';
+      ctx.fillRect(x + 4, y + 8, w - 8, h - 9);
+      // Закрученный водоворот.
+      const cx = x + Math.floor(w / 2);
+      ctx.fillStyle = '#7b6cf6';
+      ctx.fillRect(cx - 4, y + 11 + pulse, 8, 2);
+      ctx.fillStyle = '#bfefff';
+      ctx.fillRect(cx - 5, y + 16 - pulse, 10, 2);
+      ctx.fillStyle = isEntrance ? '#ffd166' : '#ff9fb2';
+      ctx.fillRect(cx - 2, y + 13, 4, 2);
+      ctx.fillStyle = '#fff8ea';
+      ctx.fillRect(cx - 1 + (pulse - 1) * 2, y + 20, 2, 2);
+      // Стрелочка у входа.
+      if (isEntrance) {
+        drawBitmapText('↓', cx - 2, y - 9, 1, '#ffd166');
+      }
+    }
+  }
+
+  function drawWindZones(lvl) {
+    if (!lvl.windZones.length) return;
+    const now = game.elapsed;
+    for (const z of lvl.windZones) {
+      ctx.fillStyle = 'rgba(191,233,255,.07)';
+      ctx.fillRect(Math.round(z.x), Math.round(z.y), Math.round(z.w), Math.round(z.h));
+      const fx = z.fx || 0;
+      const fy = z.fy || 0;
+      const horizontal = Math.abs(fx) >= Math.abs(fy);
+      for (let i = 0; i < 12; i++) {
+        const ph = mod(now * 0.42 + i * 0.17, 1);
+        ctx.fillStyle = i % 3 === 0 ? 'rgba(255,253,244,.62)' : 'rgba(191,233,255,.5)';
+        if (horizontal) {
+          const px = z.x + 3 + (fx >= 0 ? ph : 1 - ph) * Math.max(1, z.w - 16);
+          const py = z.y + 4 + ((i * 53 + 17) % Math.max(1, z.h - 10));
+          ctx.fillRect(Math.round(px), Math.round(py), 8, 1);
+          ctx.fillRect(Math.round(px + 8), Math.round(py + 1), 4, 1);
+        } else {
+          const py = z.y + 3 + (fy > 0 ? ph : 1 - ph) * Math.max(1, z.h - 14);
+          const px = z.x + 4 + ((i * 67 + 13) % Math.max(1, z.w - 8));
+          ctx.fillRect(Math.round(px), Math.round(py), 1, 8);
+          ctx.fillRect(Math.round(px + 1), Math.round(py + 8), 1, 4);
+        }
+      }
+    }
+  }
+
+  function drawLasers(lvl) {
+    const flick = Math.floor(performance.now() / 70) % 2 === 0;
+    for (const l of lvl.lasers) {
+      if (!l.active) continue;
+      const x = Math.round(l.x);
+      const y = Math.round(l.y);
+      const w = Math.round(l.w);
+      const h = Math.round(l.h);
+      const vertical = h >= w;
+      const phase = mod(l.t + (l.offset || 0), l.period);
+      const on = phase < l.onTime;
+      const warn = !on && phase > l.period - 0.38;
+      // Излучатели на концах луча.
+      if (vertical) {
+        for (const ey of [y - 6, y + h]) {
+          ctx.fillStyle = PAL.outline;
+          ctx.fillRect(x - 4, ey, w + 8, 6);
+          ctx.fillStyle = on ? '#ff6b7a' : '#5b4b6e';
+          ctx.fillRect(x - 2, ey + 2, w + 4, 2);
+        }
+      } else {
+        for (const ex of [x - 6, x + w]) {
+          ctx.fillStyle = PAL.outline;
+          ctx.fillRect(ex, y - 4, 6, h + 8);
+          ctx.fillStyle = on ? '#ff6b7a' : '#5b4b6e';
+          ctx.fillRect(ex + 2, y - 2, 2, h + 4);
+        }
+      }
+      if (on) {
+        ctx.fillStyle = 'rgba(255,107,122,.38)';
+        ctx.fillRect(x - 3, y - 3, w + 6, h + 6);
+        ctx.fillStyle = '#ff6b7a';
+        ctx.fillRect(x, y, w, h);
+        ctx.fillStyle = '#fff8ea';
+        if (vertical) ctx.fillRect(x + 2, y, Math.max(1, w - 4), h);
+        else ctx.fillRect(x, y + 2, w, Math.max(1, h - 4));
+      } else if (warn && flick) {
+        // Предупреждение перед включением.
+        ctx.fillStyle = 'rgba(255,107,122,.55)';
+        if (vertical) {
+          for (let yy = y; yy < y + h; yy += 10) ctx.fillRect(x + 2, yy, Math.max(1, w - 4), 4);
+        } else {
+          for (let xx = x; xx < x + w; xx += 10) ctx.fillRect(xx, y + 2, 4, Math.max(1, h - 4));
+        }
+      } else {
+        ctx.fillStyle = 'rgba(58,36,56,.22)';
+        if (vertical) ctx.fillRect(x + 2, y, Math.max(1, w - 4), h);
+        else ctx.fillRect(x, y + 2, w, Math.max(1, h - 4));
+      }
+    }
   }
 
   function drawSpikes(x, y, w, h, dir, chain) {
@@ -2969,9 +4115,9 @@
       ctx.fillStyle = b.pressed ? '#d9fff2' : '#ffd166';
       ctx.fillRect(x + 4, y + 1, Math.max(2, b.w - 10), 2);
       if (!b.pressed) {
-        ctx.fillStyle = PAL.outline;
-        ctx.font = '7px "Lucida Console", monospace';
-        ctx.fillText('?', x + b.w + 4, y - 3);
+        const qs = getTextScale() > 1 ? 1 : 1;
+        drawBitmapText('?', x + b.w + 4, y - FONT_H * qs - 2, qs, '#fff8ea');
+        drawBitmapText('?', x + b.w + 3, y - FONT_H * qs - 3, qs, PAL.outline);
       }
     }
   }
@@ -3039,17 +4185,14 @@
         ctx.fillRect(x + 7, y + 7, w - 14, 4);
         ctx.fillStyle = '#ffd166';
         ctx.fillRect(x + 10, y + 12, w - 20, 3);
-        ctx.fillStyle = '#fff8ea';
-        ctx.font = '6px "Lucida Console", monospace';
-        ctx.textBaseline = 'top';
-        ctx.fillText('EXIT', x + 9, y + 17);
+        drawBitmapText('EXIT', x + Math.round((w - bitmapTextWidth('EXIT', 1)) / 2), y + 16, 1, '#fff8ea');
         // Ручка и сердечко.
         ctx.fillStyle = '#ffd166';
-        ctx.fillRect(x + w - 10, y + Math.floor(h / 2), 3, 3);
+        ctx.fillRect(x + w - 10, y + 25, 3, 3);
         ctx.fillStyle = '#ff6b7a';
-        ctx.fillRect(x + 7, y + 26, 4, 4);
-        ctx.fillRect(x + 5, y + 25, 3, 3);
-        ctx.fillRect(x + 10, y + 25, 3, 3);
+        ctx.fillRect(x + 6, y + 25, 4, 4);
+        ctx.fillRect(x + 4, y + 24, 3, 3);
+        ctx.fillRect(x + 9, y + 24, 3, 3);
       }
     }
   }
@@ -3216,6 +4359,11 @@
     for (const plat of lvl.movingPlatforms) {
       if (plat.active) ctx.strokeRect(plat.x + 0.5, plat.y + 0.5, plat.w - 1, plat.h - 1);
     }
+    ctx.strokeStyle = '#6fe3c1';
+    for (const b of lvl.bouncePads) if (b.active) ctx.strokeRect(b.x + 0.5, b.y + 0.5, b.w - 1, b.h - 1);
+    for (const z of lvl.windZones) ctx.strokeRect(z.x + 0.5, z.y + 0.5, z.w - 1, z.h - 1);
+    ctx.strokeStyle = '#c58bff';
+    for (const pt of lvl.portals) ctx.strokeRect(pt.x + 0.5, pt.y + 0.5, pt.w - 1, pt.h - 1);
 
     // Игрок — бирюзовый.
     if (p) {
@@ -3235,6 +4383,11 @@
       if (t.active) ctx.strokeRect(t.x + 0.5, t.y + 0.5, t.w - 1, t.h - 1);
     }
     for (const pr of lvl.projectiles) ctx.strokeRect(pr.x + 0.5, pr.y + 0.5, pr.w - 1, pr.h - 1);
+    for (const l of lvl.lasers) {
+      if (!l.active) continue;
+      ctx.strokeStyle = laserIsOn(l) ? '#ffd166' : '#ff6b7a';
+      ctx.strokeRect(l.x + 0.5, l.y + 0.5, l.w - 1, l.h - 1);
+    }
 
     // Триггеры — жёлтые.
     ctx.strokeStyle = 'rgba(255,209,102,.9)';
@@ -3257,12 +4410,11 @@
     }
 
     // Подпись.
-    ctx.fillStyle = 'rgba(14,9,24,.78)';
-    ctx.fillRect(6, 6, 66, 14);
-    ctx.fillStyle = '#ffd166';
-    ctx.font = '7px "Lucida Console", monospace';
-    ctx.textBaseline = 'top';
-    ctx.fillText('DEBUG · F3+B', 10, 10);
+    const dbgText = 'DEBUG · F3+B';
+    const dbgW = bitmapTextWidth(dbgText, 1) + 8;
+    ctx.fillStyle = 'rgba(14,9,24,.82)';
+    ctx.fillRect(6, 6, dbgW, 15);
+    drawBitmapText(dbgText, 10, 10, 1, '#ffd166');
 
     ctx.restore();
   }
@@ -3293,8 +4445,11 @@
       ctx.fillRect(gx, gy, 2, 2);
     }
 
+    drawWindZones(lvl);
     drawSigns(lvl);
     drawPlatforms(lvl);
+    drawBouncePads(lvl);
+    drawPortals(lvl);
     drawHazards(lvl);
     drawSaws(lvl);
     drawCeilingTraps(lvl);
@@ -3304,6 +4459,7 @@
     drawFinishes(lvl);
     drawProjectiles(lvl);
     if (p && p.alive) drawGameCat(p);
+    drawLasers(lvl);
     drawParticles();
     if (debug) drawDebug(lvl, p);
 
